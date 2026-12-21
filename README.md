@@ -1,6 +1,6 @@
 # Paris + Mike: hospitality software with a 24/7 AI receptionist
 
-> Bookings, folio, invoicing and GDPR for small hotels and venues, plus **Mike**, an assistant that answers guests at any hour in Dutch, English and Spanish.
+> Bookings, folio, invoicing and GDPR for hospitality venues (restaurants, bars, small hotels), plus **Mike**, an assistant that answers guests at any hour in Dutch, English and Spanish.
 
 *Showcase repo: no product source code here. The code is private.*
 
@@ -52,5 +52,5 @@ Node.js · PostgreSQL · Docker (immutable images per release) · LLM gateway wi
 ## Honest status
 **Pilot / demo stage. No verified paying customers.** The running instances are demos with fictional data. We name no customers.
 
-## Want this for your hotel or venue?
+## Want this for your restaurant, bar or small hotel?
 **info@solgox.com** · [solgox.com](https://solgox.com) · [All projects](https://github.com/solgox)
