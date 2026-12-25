@@ -32,8 +32,17 @@ flowchart LR
 ```
 
 ## Demo
-Recorded on a **demo instance with fictional data** ("Trattoria del Sole"): the booking page and Mike's chat widget.
-Mike's replies are deliberately *not* recorded: they call a paid language model and we don't burn budget for a GIF. A live walkthrough is available on request.
+### Mike answering a whole conversation
+A guest books a room and asks about check-in, in Dutch. Two things to know:
+- **The model is local**: a small open model (`qwen2.5:3b`) on our own machine, not the cloud model the product normally uses. The booking steps come from Mike's own booking flow; the free-text answers come from the local model, shown unedited.
+- **The business is fictional**: "Hotel Kijkglas" and the guest "Alex Voorbeeld" do not exist. The instance and its database were created for this recording.
+
+Waiting time is cut.
+
+![Mike answering a conversation](media/mike-conversation.gif)
+
+### Booking page tour
+A demo instance with fictional data ("Trattoria del Sole"): the booking page and Mike's chat widget.
 
 ![Demo instance tour](media/demo-instance-tour.gif)
 
